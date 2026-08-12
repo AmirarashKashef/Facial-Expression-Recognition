@@ -1,0 +1,18 @@
+# Data & models
+data/
+models/*.h5
+models/*.keras
+*.npy
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
